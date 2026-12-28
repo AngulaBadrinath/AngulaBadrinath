@@ -32,6 +32,24 @@
 
 ---
 
+## Recruiter snapshot
+
+**2026 B.Tech graduate | Full-stack developer | Hyderabad, India | Available immediately**
+
+I build React/TypeScript interfaces, Node.js and Python/FastAPI APIs, and PostgreSQL-backed applications. My experience includes internships and freelance client delivery. I'm open to junior full-stack, backend and applied AI engineering roles, including remote opportunities.
+
+**Three projects to explore first:**
+
+| Project | What it demonstrates |
+| :--- | :--- |
+| [Wholesale ERP](https://github.com/AngulaBadrinath/Unique-Distributors) | Role-based workflows, transactional order/inventory management, automated tests and cloud deployment. |
+| [PasteBeacon](https://github.com/AngulaBadrinath/PasteBeacon) · [Live demo](https://pastebeacon.vercel.app/) | Next.js, TypeScript, PostgreSQL and atomic view limits for expiring developer snippets. |
+| [ARA](https://github.com/AngulaBadrinath/ARA) | Python/FastAPI, document processing, tenant-scoped persistence and AI application integration. |
+
+[Portfolio](https://angulabadrinath.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/angulabadrinath/)
+
+---
+
 ## About
 
 I am **Angula Badrinath**, a **2026 B.Tech graduate** and software engineer focused on building robust, production-oriented systems.
